@@ -1,0 +1,12 @@
+SchoolID,SchoolName,Year,DemographicGroup,Enrollment,GraduationRate,four_year_grad_rate,district_id,school_code
+101,East High School,2022,Black/African American,550,85.2,,10,101
+101,East High School,2023,Black/African American,560,86.5,,10,101
+101,East High School,2024,Black/African American,540,87.1,,10,101
+102,West Academy,2022,Hispanic/Latino,320,78.1,,10,102
+102,West Academy,2023,Hispanic/Latino,330,,79.5,10,102
+103,North High School,2022,White,410,92.4,,10,103
+103,North High School,2023,White,405,93.0,,10,103
+104,South Elementary,2022,Black/African American,600,NA,,10,104
+104,South Elementary,2023,Black/African American,610,81.5,,10,104
+105,Center High School,2022,Asian,250,95.5,,10,105
+105,Center High School,2023,Asian,260,96.0,,10,105
